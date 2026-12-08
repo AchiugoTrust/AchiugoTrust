@@ -24,7 +24,7 @@ I'm an aspiring **Data and ML Engineer** passionate about personalizing artifici
 ###  [Locator](https://locator-production-5aef3d69.up.railway.app/)
 
 
-![Project Screenshot](CollegeLeaderboard.png)
+![Project Screenshot](Locator.png)
 
 **Locator** helps someone find their way to a person’s shared map pin. A Captain shares their location and a short code; anyone with that code can open a map and get a route to the Captain.
 
