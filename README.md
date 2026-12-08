@@ -8,7 +8,6 @@ I'm an aspiring **Data and ML Engineer** passionate about personalizing artifici
 - 🔭 Working on: **A SaaS web app for academic management, integrating real-time leaderboards and scalable backend infrastructure**
 - 🌍 Languages: **Python, Go, SQL**
 - 📫 How to reach me: **achiugotrust@gmail.com**
-- ⚡ Fun fact: **_If the world were ending, find me buried in a book_.**
 
 ## My Skills 🧠
 
@@ -22,11 +21,12 @@ I'm an aspiring **Data and ML Engineer** passionate about personalizing artifici
 
 ## Featured Projects 💻
 
-###  [CollegeLeaderboard](https://college-leaderboard-ie1l2r6hh-achiugotrusts-projects.vercel.app/)
+###  [Locator](https://locator-production-5aef3d69.up.railway.app/)
+
 
 ![Project Screenshot](CollegeLeaderboard.png)
 
-**CollegeLeaderboard** is a scalable web app designed to streamline academic processes. Features include **real-time student leaderboards** and **separate exam and assignment management**. Built with **Node.js, PocketBase, and Docker**.
+**Locator** helps someone find their way to a person’s shared map pin. A Captain shares their location and a short code; anyone with that code can open a map and get a route to the Captain.
 
 
 ## Get in Touch 📬
